@@ -1,4 +1,0 @@
-*.db
-*.tmp
-__pycache__/
-.env
